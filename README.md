@@ -1,6 +1,13 @@
 # Bitcoin Fear & Greed vs Hyperliquid Trader Performance
 ## Quantitative Analysis Project
 
+> **Repository status and reproducibility**
+> The published repository includes the [Jupyter notebook](Bitcoin_FearGreed_Analysis.ipynb), [written analysis report](analysis_report.md), [requirements file](requirements.txt), and ten chart images. View the [sentiment versus performance chart](fig3_sentiment_vs_performance.png) for a quick project overview.
+>
+> The two original CSV datasets are **not included in this public repository**. To rerun the notebook, obtain authorized copies of `historical_data.csv` and `fear_greed_index.csv`, place them next to the notebook, install dependencies with `pip install -r requirements.txt`, and run the notebook. The notebook may generate an `outputs/` folder; the published chart images currently live at the repository root. The standalone script and interview-prep file described below are not currently published. The original analysis notes, results and planned folder structure below are preserved for reference. Historical associations are not proof of causality or investment recommendations.
+
+![Sentiment versus performance chart](fig3_sentiment_vs_performance.png)
+
 ---
 
 ## Project Overview
